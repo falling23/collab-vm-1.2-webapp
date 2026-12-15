@@ -1,0 +1,22 @@
+{
+	"SiteNameOverride": null,
+	"WelcomeModalTitleOverride": null,
+	"WelcomeModalLeadOverride": null,
+	"WelcomeModalLocalStorageKey": "no-welcome-modal",
+	"WelcomeModalVersion": "1",
+	"ChatSound": "//computernewb.com/collab-vm/notify.ogg",
+	"ServerAddresses": [
+		"wss://fallingcvmserver.serveousercontent.com"
+	],
+	"ServerAddressesListURI": null,
+	"NSFWVMs": ["vm0b0t"],
+	"RawMessages": {
+		"VMTitles": true,
+		"Messages": true
+	},
+	"Auth": {
+		"Enabled": false,
+		"APIEndpoint": "http://127.0.0.1:5858"
+	},
+	"DetectLegacyIAOSCommands": true
+}
