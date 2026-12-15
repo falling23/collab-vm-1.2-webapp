@@ -6,7 +6,7 @@
 	"WelcomeModalVersion": "1",
 	"ChatSound": "//computernewb.com/collab-vm/notify.ogg",
 	"ServerAddresses": [
-		"wss://fallingcvmserver.serveousercontent.com"
+		"wss://winners-craig-close-consider.trycloudflare.com"
 	],
 	"ServerAddressesListURI": null,
 	"NSFWVMs": ["vm0b0t"],
